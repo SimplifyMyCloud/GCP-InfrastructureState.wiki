@@ -1,4 +1,4 @@
-* [Naming Conventions](Naming-Convention.md)
+* Naming Conventions
 
 * IP Spacing Sandbox
 
