@@ -2,7 +2,7 @@ Welcome to the GCP-InfrastructureState wiki!
 
 Links:
 
-[GCP & Infrastructure Naming Conventions](Naming-Conventions.md)
+[GCP & Infrastructure Naming Conventions](Naming-Convention.md)
 
 GCP Networks IP Spacing:
 
